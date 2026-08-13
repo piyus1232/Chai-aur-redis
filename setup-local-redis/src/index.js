@@ -16,7 +16,7 @@ app.post("/banner", async (req, res) => {
     res.json({ success: true });
 
 })
-//get banner endpoint
+
 app.get("/banner", async (req, res) => {
 
 
